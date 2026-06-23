@@ -1,4 +1,6 @@
-#EPS
+#BlackCode
+#Github: https://github.com/nullBlackCode
+#version 1.1.2
 import requests
 import time
 import os
@@ -14,8 +16,7 @@ INSTAGRAM_LOGO = """
   ██║██║╚██╗██║╚════██║   ██║   ██╔══██║██║   ██║██╔══██╗██╔══██║██║╚██╔╝██║
   ██║██║ ╚████║███████║   ██║   ██║  ██║╚██████╔╝██║  ██║██║  ██║██║ ╚═╝ ██║
   ╚═╝╚═╝  ╚═══╝╚══════╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝
-  WebSite: https://eps.ct.ws
-  telegram chanel: @EPS_CHANEL
+  Github: https://github.com/nullBlackCode
 \033[0m
 """
 
