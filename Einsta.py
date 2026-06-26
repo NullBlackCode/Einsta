@@ -1,6 +1,6 @@
 #BlackCode
 #Github: https://github.com/nullBlackCode
-#version 1.1.2
+#version 1.1.3
 import requests
 import time
 import os
