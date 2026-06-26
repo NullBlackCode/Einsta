@@ -1,8 +1,6 @@
 ### Einsta
 # Cracker Better Account Instagram
 ``
-# test text
-# git vs code
 > The best script to brute force Instagram accounts!
 This script has its own API and does not require manipulation and you can also use it with a file list proxy to prevent the crack speed from increasing.
 ``
